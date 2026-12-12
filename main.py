@@ -1,9 +1,9 @@
 import os
 
 TIP = (
-    "Tip: change your bathroom scale's batteries today — it logged 214 "
-    "midnight raids and 41 'starting Mondays,' and tomorrow it starts "
-    "telling the truth."
+    "Tip: swap your bathroom scale's batteries — it logged 214 midnight "
+    "weigh-ins and 41 'starting Mondays,' and waking it syncs both to "
+    "the family app."
 )
 
 

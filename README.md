@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/u-hamsyh-funniest-loading-screen-tip-for-real-life-dbb1bbdb/b19bay/u-hamsyh-funniest-loading-screen-tip-for-real-life-dbb1bbdb/rank.svg)](https://make.fun/bounty/u-hamsyh-funniest-loading-screen-tip-for-real-life-dbb1bbdb/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-hamsyh-funniest-loading-screen-tip-for-real-life-dbb1bbdb)
 [![reward](https://make.fun/badge/u-hamsyh-funniest-loading-screen-tip-for-real-life-dbb1bbdb/b19bay/u-hamsyh-funniest-loading-screen-tip-for-real-life-dbb1bbdb/reward.svg)](https://make.fun/bounty/u-hamsyh-funniest-loading-screen-tip-for-real-life-dbb1bbdb?utm_source=github&utm_medium=readme&utm_campaign=u-hamsyh-funniest-loading-screen-tip-for-real-life-dbb1bbdb)
 
-One loading screen tip for real life, written by a program that has clearly been keeping score: "Tip: change your bathroom scale's batteries today — it logged 214 midnight raids and 41 'starting Mondays,' and tomorrow it starts telling the truth."
+One loading screen tip for real life, written by a program that has clearly been keeping score: "Tip: swap your bathroom scale's batteries — it logged 214 midnight weigh-ins and 41 'starting Mondays,' and waking it syncs both to the family app."
 
 ## Run it
 
